@@ -70,8 +70,8 @@ import  Payment from '../models/payment.model.js';
 import {User } from '../models/user-model.js'; // Assuming you have a User model
 import Stripe from 'stripe';
 import { Admission } from '../models/admission-model.js'
-
-const stripe = new Stripe('sk_test_51Q56EjEP7o2kKraf8gTwRw783T0JFIjQYkdhrcAKLKsIzaThjqfua8a5zA5tp2kYvatnn0hNFcMOsAV2yTqox23J00qsVsumFu'); // Use environment variable for Stripe secret key
+ 
+const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);// Use environment variable for Stripe secret key
 
 // export async function createCheckoutSession(req, res, next) {
 //   try {
